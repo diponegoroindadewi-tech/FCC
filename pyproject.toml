@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcc-complaint-triage"
+version = "1.0.0"
+description = "Reproducible synthetic fraud complaint triage analytics"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fcc-triage = "fcc.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["fcc"]
+
+[tool.setuptools.package-data]
+fcc = ["triage.sql"]
